@@ -204,8 +204,8 @@ importers:
         specifier: 3.19.1
         version: 3.19.1
       renovate:
-        specifier: 45.3.1
-        version: 45.3.1(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.3.2
+        version: 45.3.2(supports-color@7.2.0)(typanion@3.14.0)
       semantic-release:
         specifier: 26.0.1
         version: 26.0.1(supports-color@7.2.0)
@@ -1838,6 +1838,9 @@ packages:
   ecdsa-sig-formatter@1.0.11:
     resolution: {integrity: sha512-nagl3RYrbNv6kQkeJIpt6NJZy8twLB/2vtz6yN9Z4vRKHN4/QZJIEbqohALSgwKdnksuY3k5Addp5lg8sVoVcQ==}
 
+  eckey-utils@0.7.14:
+    resolution: {integrity: sha512-s/mENS+mMnJjDSydy0muBQQHMTWJ1nPe8EiphANZrf+lv/1u35aP9WvWHTWqCBJ21blNIurGF7UoLjtaOpoCFw==}
+
   editorconfig@3.0.2:
     resolution: {integrity: sha512-T0ix8GhtxyKVfUFEcvdNDt3YGqlwkFHbD4/5bgFUDgFmxhI/cSRAeJ87/Sz//Cq8Eam6JX/e23RkoFO71P7aAA==}
     engines: {node: '>=20'}
@@ -2921,8 +2924,8 @@ packages:
     resolution: {integrity: sha512-1FlR+gjXK7X+AsAHso35MnyN5KqGwJRi/31ft6x0M194ht7S+rWAvd7PHss9xSKMzE0asv1pyIHaJYq+BbacAQ==}
     engines: {node: '>=12'}
 
-  openpgp@6.3.2:
-    resolution: {integrity: sha512-wcZTzHz41LV8Y48zH/JlD1JT8YdNmpWOuMAjQ/podvvCwsjBEU37K3znJh4UQcj3hksE5z9TzvhbUbwzsGvlLQ==}
+  openpgp@6.3.3:
+    resolution: {integrity: sha512-W0foQI+Zb7/TCy7Z50gqZejYe3oJkiZJ9OSV4ImuRT8MmoKOJhtAMvRm6w9STlyYluLiuezG7+0Qdqbcmmx7ig==}
     engines: {node: '>= 18.0.0', typescript: '>= 5.0.0'}
     peerDependencies:
       '@openpgp/web-stream-tools': ~0.3.0
@@ -3251,8 +3254,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.3.1:
-    resolution: {integrity: sha512-FNG/PwlEjCiWYieanN08+Wgulb3ERDfP1awIdQ7tkamPESuNmjt1hp56UMXqlkB7+GVCyMHV/4xd6r1fO3zSHQ==}
+  renovate@45.3.2:
+    resolution: {integrity: sha512-+aWuZdFhLhVq8aPR0K6qEQfwZlZzsiKjRynqvkFL9oYy4H9q7q67wNqREORs8ebYGMXPT8JGYhczNMxNp2evnw==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -5519,6 +5522,9 @@ snapshots:
     dependencies:
       safe-buffer: 5.2.1
 
+  eckey-utils@0.7.14:
+    optional: true
+
   editorconfig@3.0.2:
     dependencies:
       '@one-ini/wasm': 0.2.1
@@ -6742,7 +6748,9 @@ snapshots:
     dependencies:
       mimic-fn: 4.0.0
 
-  openpgp@6.3.2:
+  openpgp@6.3.3:
+    dependencies:
+      eckey-utils: 0.7.14
     optional: true
 
   oxfmt@0.80.0:
@@ -7101,7 +7109,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.3.1(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.3.2(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1139.0
       '@aws-sdk/client-ec2': 3.1139.0
@@ -7226,7 +7234,7 @@ snapshots:
       yauzl: 3.4.0
       zod: 4.6.7
     optionalDependencies:
-      openpgp: 6.3.2
+      openpgp: 6.3.3
       re2: 1.27.2
     transitivePeerDependencies:
       - '@node-rs/xxhash'
