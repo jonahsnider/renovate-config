@@ -32,7 +32,7 @@
 		"oxfmt": "0.81.0",
 		"oxlint": "1.96.0",
 		"railway": "3.20.3",
-		"renovate": "45.12.1",
+		"renovate": "45.13.0",
 		"semantic-release": "26.0.1",
 		"typescript": "7.0.2"
 	},
