@@ -189,8 +189,8 @@ importers:
         built: true
     devDependencies:
       '@codemod.com/jssg-types':
-        specifier: 1.6.3
-        version: 1.6.3
+        specifier: 1.7.0
+        version: 1.7.0
       codemod:
         specifier: 1.18.7
         version: 1.18.7
@@ -406,8 +406,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@codemod.com/jssg-types@1.6.3':
-    resolution: {integrity: sha512-b5829ixO5TdGL5xg5YcL9YfiLC3WwFZU+8Zx78NpsHlJ1iySbqfA0g0psqNXv8ss/r7hdpy2KiBXm3GE6bN5bQ==}
+  '@codemod.com/jssg-types@1.7.0':
+    resolution: {integrity: sha512-pPd+BPvOwZVfdWetMvuIaA5QOPIo7EUnZRMX8QG4Nugf11waoBeKn3BYBuvS0xkusojkoSimU9FMQPVH/a0lCA==}
 
   '@colors/colors@1.5.0':
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
@@ -4177,7 +4177,7 @@ snapshots:
   '@codemod.com/cli-win32-x64-msvc@1.18.7':
     optional: true
 
-  '@codemod.com/jssg-types@1.6.3': {}
+  '@codemod.com/jssg-types@1.7.0': {}
 
   '@colors/colors@1.5.0':
     optional: true
