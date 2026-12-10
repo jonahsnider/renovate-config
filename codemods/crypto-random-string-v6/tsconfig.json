@@ -14,5 +14,5 @@
 		"types": ["@codemod.com/jssg-types"],
 		"verbatimModuleSyntax": true
 	},
-	"include": ["scripts/**/*.ts"]
+	"include": ["scripts/**/*.ts", "workflow.ts"]
 }
