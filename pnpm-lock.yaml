@@ -192,8 +192,8 @@ importers:
         specifier: 1.7.0
         version: 1.7.0
       codemod:
-        specifier: 1.18.7
-        version: 1.18.7
+        specifier: 2.1.2
+        version: 2.1.2
       oxfmt:
         specifier: 0.82.0
         version: 0.82.0
@@ -360,48 +360,48 @@ packages:
   '@cdktf/hcl2json@0.21.0':
     resolution: {integrity: sha512-cwX3i/mSJI/cRrtqwEPRfawB7pXgNioriSlkvou8LWiCrrcDe9ZtTbAbu8W1tEJQpe1pnX9VEgpzf/BbM7xF8Q==}
 
-  '@codemod.com/cli-darwin-arm64@1.18.7':
-    resolution: {integrity: sha512-ZxvZOk8dTqoL5/MB5BcXccrJGavvlv44mZnoOvvbKtoyFEDwJlMcE0SDsLQ6/1WiEPUaBxfIUMqlPlon0EvLJA==}
+  '@codemod.com/cli-darwin-arm64@2.1.2':
+    resolution: {integrity: sha512-34Qzlb062i2mF9iVbtRs3HK+3NdRLypokgqGgR4maaLZPaYJcvjpap1eXJlfiW8uWd9jndQGo96s6pCF6PAYJQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@codemod.com/cli-darwin-x64@1.18.7':
-    resolution: {integrity: sha512-yaUFBYiRtX8l/+U1/061xHjFsmxMJgCNVCdixg91LBp+t0Znbh02AQkH5iBV5uK/VsljUwd3Z680X43YIbed8w==}
+  '@codemod.com/cli-darwin-x64@2.1.2':
+    resolution: {integrity: sha512-mxv2lAiShYiqjnGxJ7vfUMqaByZbhbObuuFegruh9+LoxGQjZ6oipFSz3Pqky6HmRBTLSSYJpvcsMlb5TnU7TA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@codemod.com/cli-linux-arm64-gnu@1.18.7':
-    resolution: {integrity: sha512-hvR3eYmRZLbjz/+/rmxhOTE5cRAxAqFTqItiHXEJQTHSkPVKupD3tccLmRl0pfxrVf4aBGhUwZ8gpGVVSbsfcw==}
+  '@codemod.com/cli-linux-arm64-gnu@2.1.2':
+    resolution: {integrity: sha512-/E7skcnYhezffU5+I6+baxOShrwX7O7WWc31a8JjHdFdq2KNFclSQ8tFUyukBiPBQ78Fm91yXpzIhZMZD/2bqg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@codemod.com/cli-linux-arm64-musl@1.18.7':
-    resolution: {integrity: sha512-sqyFtpjfBYONpprA9V+AEPnK5iLm8aL9XddOL6rYWFKVgHQZa1reaVt/cZ2uiM+CDTn2YKAurVX54rkRaL+bqw==}
+  '@codemod.com/cli-linux-arm64-musl@2.1.2':
+    resolution: {integrity: sha512-g818Hu9yWm0qXu4+Q/iii8+9BvnX2Z9McNIwnNWr5xewCrFOfIG2UpAe8g9fXs0o0naBE1LF6jF3aaf7z8EGig==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@codemod.com/cli-linux-x64-gnu@1.18.7':
-    resolution: {integrity: sha512-KrmyOe+NlzAj/E4qn7YpKF/bm4CbDbshRBI3upPNGXWLAxSVuy/zIMVic9KJcfgnNRqHNhKzzGKSBvGJkyzgpA==}
+  '@codemod.com/cli-linux-x64-gnu@2.1.2':
+    resolution: {integrity: sha512-rar3TiRlbjC8nqY+bDkOQQTVTauo8ea3kNwPTx1RUUDztWkmwkRqNvEC6hD05KGvz6qIMaXw7+ayOQcG3QteFA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@codemod.com/cli-linux-x64-musl@1.18.7':
-    resolution: {integrity: sha512-e7JhVMyJde+Ko4rCWvggcCOCGZy2dYSxs7QI/xtdBs5t9DZD2UuJLoJM+WX+7UiqRDOGppjCSY3+CT0hpcRTTA==}
+  '@codemod.com/cli-linux-x64-musl@2.1.2':
+    resolution: {integrity: sha512-AseXmkQOEFWgVnZrzQXiid/eF1Y/JBy9/7b2ASzHEEaDhAmUqcy7p82l1HSZsmANaWvJAhMhVNpl7Fel1cZD2w==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@codemod.com/cli-win32-x64-msvc@1.18.7':
-    resolution: {integrity: sha512-DnKzYRDXah1q3qH2WOST47dLndapje3qAqc6lI6RJwPw4oZhrM7lBBKWbDkMRJPKe3rtf6q1cYT3m/CsypB5Jw==}
+  '@codemod.com/cli-win32-x64-msvc@2.1.2':
+    resolution: {integrity: sha512-z+GL/AZPWHmJwEa4NNj7uTmiyOzSQl/M7iKXblC6bVMD2aaGKy/yfQjQ+WpB6YGehGm7MIbXucfNt0741029NA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
@@ -1627,8 +1627,8 @@ packages:
   clone-response@1.0.3:
     resolution: {integrity: sha512-ROoL94jJH2dUVML2Y/5PEDNaSHgeOdSDicUyS7izcF63G6sTc/FTjLub4b8Il9S8S0beOfYt0TaA5qvFK+w0wA==}
 
-  codemod@1.18.7:
-    resolution: {integrity: sha512-hofTFJEWip937P57pHZbSGH+3iL7PL/IOcp7f36yURkwUEHgPq6fFRNjnKTOk8XjD/W006OQYZkxqR9boIMEvQ==}
+  codemod@2.1.2:
+    resolution: {integrity: sha512-Xiq8C6wRdHt5UWVM7w7LjUHmkH+o+JuNSRsQinB704mnI7P6ijCMnDJ/4Il179CGb8pmilPBt1Q/my89/pq/qg==}
     engines: {node: '>= 16.0.0'}
     hasBin: true
 
@@ -4147,25 +4147,25 @@ snapshots:
     dependencies:
       fs-extra: 11.3.0
 
-  '@codemod.com/cli-darwin-arm64@1.18.7':
+  '@codemod.com/cli-darwin-arm64@2.1.2':
     optional: true
 
-  '@codemod.com/cli-darwin-x64@1.18.7':
+  '@codemod.com/cli-darwin-x64@2.1.2':
     optional: true
 
-  '@codemod.com/cli-linux-arm64-gnu@1.18.7':
+  '@codemod.com/cli-linux-arm64-gnu@2.1.2':
     optional: true
 
-  '@codemod.com/cli-linux-arm64-musl@1.18.7':
+  '@codemod.com/cli-linux-arm64-musl@2.1.2':
     optional: true
 
-  '@codemod.com/cli-linux-x64-gnu@1.18.7':
+  '@codemod.com/cli-linux-x64-gnu@2.1.2':
     optional: true
 
-  '@codemod.com/cli-linux-x64-musl@1.18.7':
+  '@codemod.com/cli-linux-x64-musl@2.1.2':
     optional: true
 
-  '@codemod.com/cli-win32-x64-msvc@1.18.7':
+  '@codemod.com/cli-win32-x64-msvc@2.1.2':
     optional: true
 
   '@codemod.com/jssg-types@1.7.0': {}
@@ -5324,17 +5324,17 @@ snapshots:
     dependencies:
       mimic-response: 1.0.1
 
-  codemod@1.18.7:
+  codemod@2.1.2:
     dependencies:
       detect-libc: 2.1.2
     optionalDependencies:
-      '@codemod.com/cli-darwin-arm64': 1.18.7
-      '@codemod.com/cli-darwin-x64': 1.18.7
-      '@codemod.com/cli-linux-arm64-gnu': 1.18.7
-      '@codemod.com/cli-linux-arm64-musl': 1.18.7
-      '@codemod.com/cli-linux-x64-gnu': 1.18.7
-      '@codemod.com/cli-linux-x64-musl': 1.18.7
-      '@codemod.com/cli-win32-x64-msvc': 1.18.7
+      '@codemod.com/cli-darwin-arm64': 2.1.2
+      '@codemod.com/cli-darwin-x64': 2.1.2
+      '@codemod.com/cli-linux-arm64-gnu': 2.1.2
+      '@codemod.com/cli-linux-arm64-musl': 2.1.2
+      '@codemod.com/cli-linux-x64-gnu': 2.1.2
+      '@codemod.com/cli-linux-x64-musl': 2.1.2
+      '@codemod.com/cli-win32-x64-msvc': 2.1.2
 
   color-convert@1.9.3:
     dependencies:
