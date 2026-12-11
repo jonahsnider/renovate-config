@@ -204,8 +204,8 @@ importers:
         specifier: 3.21.0
         version: 3.21.0
       renovate:
-        specifier: 45.28.2
-        version: 45.28.2(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.28.3
+        version: 45.28.3(supports-color@7.2.0)(typanion@3.14.0)
       semantic-release:
         specifier: 26.0.2
         version: 26.0.2(supports-color@7.2.0)
@@ -1707,8 +1707,8 @@ packages:
     resolution: {integrity: sha512-/fmHcoczPy5cMcmJ6ex7J7LAwb545V1dNmRrdDGP3hwStg/06IYP56YgBySCSdWGDz2PJYQyDukaR8b8R5o2HA==}
     engines: {node: '>=18.0'}
 
-  cronstrue@3.55.0:
-    resolution: {integrity: sha512-X64mKcVAc96sgBj4jWieEHHBdLdt4MjJFZ/72jrLz+ixgQ0+as1tizKMhDeLKKzNJVaE9Z9vDCTANLSCHpjTYw==}
+  cronstrue@3.56.0:
+    resolution: {integrity: sha512-EoSPiA87wDWlxDE1A05BI4v5CXK9+QaB/6KJ/fYSJPIsDhE+4MepjU/jetej4t2hPhl4weWjWXOcqkDgR3fHiw==}
     hasBin: true
 
   cross-spawn@7.0.6:
@@ -3255,8 +3255,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.28.2:
-    resolution: {integrity: sha512-q9YXVoCPm6+dv37AH89O8l0cawxYBWpgg4kBMaJIN7QDzNz3IWbL94XoXoVlySH5byMgjKku4ABp2YwiJD2dQA==}
+  renovate@45.28.3:
+    resolution: {integrity: sha512-NcR7anXcthAEttBV7gkfEEtyqyh3a4kneBWdC4SepnLY1K7v1SRE5NSCP4nxD9fU3ZeUzHbXFWLe1pDJYdPL5g==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -5407,7 +5407,7 @@ snapshots:
 
   croner@11.0.1: {}
 
-  cronstrue@3.55.0: {}
+  cronstrue@3.56.0: {}
 
   cross-spawn@7.0.6:
     dependencies:
@@ -7119,7 +7119,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.28.2(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.28.3(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -7175,7 +7175,7 @@ snapshots:
       commander: 15.1.0
       common-tags: 1.8.2
       croner: 11.0.1
-      cronstrue: 3.55.0
+      cronstrue: 3.56.0
       deepmerge: 4.3.1
       dequal: 2.0.3
       detect-indent: 7.0.2
