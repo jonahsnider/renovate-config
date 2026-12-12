@@ -28,7 +28,7 @@
 	},
 	"devDependencies": {
 		"@codemod.com/jssg-types": "1.7.0",
-		"codemod": "2.1.2",
+		"codemod": "2.2.1",
 		"oxfmt": "0.82.0",
 		"oxlint": "1.97.0",
 		"railway": "3.22.0",
