@@ -31,7 +31,7 @@
 		"codemod": "2.1.2",
 		"oxfmt": "0.82.0",
 		"oxlint": "1.97.0",
-		"railway": "3.21.0",
+		"railway": "3.22.0",
 		"renovate": "45.28.5",
 		"semantic-release": "26.0.2",
 		"typescript": "7.0.2"
