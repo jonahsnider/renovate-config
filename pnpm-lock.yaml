@@ -201,8 +201,8 @@ importers:
         specifier: 1.98.0
         version: 1.98.0
       railway:
-        specifier: 3.23.0
-        version: 3.23.0
+        specifier: 3.23.1
+        version: 3.23.1
       renovate:
         specifier: 45.35.2
         version: 45.35.2(supports-color@7.2.0)(typanion@3.14.0)
@@ -3204,8 +3204,8 @@ packages:
     resolution: {integrity: sha512-WuyALRjWPDGtt/wzJiadO5AXY+8hZ80hVpe6MyivgraREW751X3SbhRvG3eLKOYN+8VEvqLcf3wdnt44Z4S4SA==}
     engines: {node: '>=10'}
 
-  railway@3.23.0:
-    resolution: {integrity: sha512-YnftABJjMa3AnP5sIsiwQqK3gMTBTsFAH4B8Gw0I/7L+kTuzM+bknMO0oJscXfHoLOU+EDzmWs7cFb4u7Pda7w==}
+  railway@3.23.1:
+    resolution: {integrity: sha512-KTmPd/BskI0j5N71bUQvTqRqJ14aXyADDV4S0tDEu+nfODM4MncJWTJ/W+XxCpYFePzKOBb9kuUhB14HW3oWYw==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -7015,7 +7015,7 @@ snapshots:
 
   quick-lru@5.1.1: {}
 
-  railway@3.23.0:
+  railway@3.23.1:
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.14.2)
       graphql: 16.14.2
