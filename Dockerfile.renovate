@@ -1,4 +1,4 @@
-FROM ghcr.io/mend/renovate-ce:15.13.0@sha256:0884960683e261f43fa19d0e999c871a523b06c117389f8d4fd78fba89c52c69
+FROM ghcr.io/mend/renovate-ce:16.0.0@sha256:62790ba908ed8e1215d8b4bf61be4599ffaec3d0ce906bfaa40df0e8c801f263
 
 USER root
 
