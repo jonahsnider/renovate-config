@@ -62,6 +62,10 @@
 			"matchPackageNames": ["convex", "convex-*", "@convex-dev/**"]
 		},
 		{
+			"groupName": "astryxdesign",
+			"matchSourceUrls": ["https://github.com/meta/astryx", "https://github.com/facebook/astryx"]
+		},
+		{
 			"groupName": "error-prone",
 			"matchSourceUrls": ["https://github.com/google/error-prone", "https://github.com/PicnicSupermarket/error-prone-support"]
 		},
