@@ -34,7 +34,7 @@
 		"railway": "3.26.0",
 		"renovate": "45.40.3",
 		"semantic-release": "26.0.2",
-		"typescript": "7.0.2"
+		"typescript": "7.1.2"
 	},
 	"dependenciesMeta": {
 		"re2": {
