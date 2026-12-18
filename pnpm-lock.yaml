@@ -204,8 +204,8 @@ importers:
         specifier: 3.26.0
         version: 3.26.0(@opentelemetry/api@1.10.0)
       renovate:
-        specifier: 45.40.1
-        version: 45.40.1(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.40.2
+        version: 45.40.2(supports-color@7.2.0)(typanion@3.14.0)
       semantic-release:
         specifier: 26.0.2
         version: 26.0.2(supports-color@7.2.0)
@@ -3264,8 +3264,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.40.1:
-    resolution: {integrity: sha512-dtbVoSzyhSeFj4HGDvL2WYzGBNnVjbY/rBFewP0bYYDjClcDQs4orctrl3fknTFrV15UgBZM1R3CplXiF+8OcQ==}
+  renovate@45.40.2:
+    resolution: {integrity: sha512-JFPpK5y+RqiCKcl4Wn416NzGTGBIbJ8vBIEM4WiqflT3Ylkh4cYkkuKirOaB489G46CEb7LA4O4gmNGlnLFKDg==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -7132,7 +7132,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.40.1(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.40.2(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
