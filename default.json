@@ -62,7 +62,7 @@
 			"matchPackageNames": ["convex", "convex-*", "@convex-dev/**"]
 		},
 		{
-			"groupName": "astryxdesign",
+			"groupName": "astryx",
 			"matchSourceUrls": ["https://github.com/meta/astryx", "https://github.com/facebook/astryx"]
 		},
 		{
