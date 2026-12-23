@@ -204,8 +204,8 @@ importers:
         specifier: 3.26.0
         version: 3.26.0(@opentelemetry/api@1.10.0)
       renovate:
-        specifier: 45.49.2
-        version: 45.49.2(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.49.3
+        version: 45.49.3(supports-color@7.2.0)(typanion@3.14.0)
       semantic-release:
         specifier: 26.0.3
         version: 26.0.3(supports-color@7.2.0)
@@ -1038,8 +1038,8 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@renovatebot/base-image@14.18.5':
-    resolution: {integrity: sha512-bOpLIKS0t25KpOixU1X3I3LHPCfdBedotLn+TI4b7uZW7W/5mRVZ7u9KYwy2hSCCNBjVKhH7qBN+mWuTMHRHNg==}
+  '@renovatebot/base-image@14.18.6':
+    resolution: {integrity: sha512-BUXaFarXOCWsVAcyLwB+EX1+yrhRFlKTVJx4LKBMFQNq4cnujXQ1jpIMUZNmlsWTXB/wNTncwgoWZ+MLA5cRoQ==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -3255,8 +3255,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.49.2:
-    resolution: {integrity: sha512-PwnpshvipwKA3dPKi6H1Okc4LizNRSBKJ2/d01cO1LoMDHPOgD4Ejs8JCfShNbggMvyhpqFOH9c7tNNH1XbSGw==}
+  renovate@45.49.3:
+    resolution: {integrity: sha512-N1O3NP2t4ovWKkknB2F4MJiOzyhdda1uqfunWtgFIPhpVTY59EHq4vWvHoR3u663Wl3AUleiBRBxvRH+kvz+fw==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -4685,7 +4685,7 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
-  '@renovatebot/base-image@14.18.5(zod@4.6.7)':
+  '@renovatebot/base-image@14.18.6(zod@4.6.7)':
     dependencies:
       '@containerbase/base': 15.1.54(zod@4.6.7)
     optionalDependencies:
@@ -7078,7 +7078,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.49.2(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.49.3(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -7111,7 +7111,7 @@ snapshots:
       '@pnpm/parse-overrides': 1001.0.4
       '@qnighy/marshal': 0.1.3
       '@redis/client': 6.4.0(@opentelemetry/api@1.10.0)
-      '@renovatebot/base-image': 14.18.5(zod@4.6.7)
+      '@renovatebot/base-image': 14.18.6(zod@4.6.7)
       '@renovatebot/detect-tools': 5.0.0
       '@renovatebot/good-enough-parser': 4.0.3
       '@renovatebot/osv-offline': 4.5.13(supports-color@7.2.0)(zod@4.6.7)
