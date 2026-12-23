@@ -204,8 +204,8 @@ importers:
         specifier: 3.26.0
         version: 3.26.0(@opentelemetry/api@1.10.0)
       renovate:
-        specifier: 45.49.0
-        version: 45.49.0(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.49.1
+        version: 45.49.1(supports-color@7.2.0)(typanion@3.14.0)
       semantic-release:
         specifier: 26.0.3
         version: 26.0.3(supports-color@7.2.0)
@@ -412,15 +412,6 @@ packages:
   '@colors/colors@1.5.0':
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
     engines: {node: '>=0.1.90'}
-
-  '@containerbase/base@15.1.53':
-    resolution: {integrity: sha512-6lfPzZT621BLtueYs/c1LR3JBv5qEBc3AHIY36CTFZBIa8P0Y4Z8SEGnbwsyVg3XcC7iz2Rpgtm8E6Y7t1GsXg==}
-    engines: {node: '>=24.10.0'}
-    peerDependencies:
-      zod: ^4.0.0
-    peerDependenciesMeta:
-      zod:
-        optional: true
 
   '@containerbase/base@15.1.54':
     resolution: {integrity: sha512-cm4cgvhggzWF4y9dgkvwMvXqs346Vnk3lAAjOr+iOm7yO5vlKXSW2TEta4WuMJtCyzsx/BKtaJYPpqQ43ws7gw==}
@@ -3264,8 +3255,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.49.0:
-    resolution: {integrity: sha512-40oCtwovzYer77FYX3qTN3rLixHAIg/mvX+LCgchJQRsxHWg2zLUgpsxAsB7gxaKEpkmKfyEecYvNXbuPMT/sg==}
+  renovate@45.49.1:
+    resolution: {integrity: sha512-QiV0MI5Ad6ufIDc8axB7HUjIFGgz9n0RbYwqvW7n/2PTCwivoO3SHCg8KBZLWRpyeC24nqUJdR/NAHfiSPKGWg==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -3699,8 +3690,8 @@ packages:
     resolution: {integrity: sha512-/tMVQdp/2eE90fGb6npbd2nLHH8jamzLLeZhLEKTz4Rc38wO5AeEuIhoWroWWfQJS50ZzL4Xod9JER/pJWTTEQ==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  url-join@6.0.0:
-    resolution: {integrity: sha512-GrPbZO5/Il4fCWGbvu9nWsanTvCBOPluHf3lzCA+NlfTyObhpt4T6MufVyRj4HAkh3XARV1OTPGHmJfj6LI/jg==}
+  url-join@6.0.1:
+    resolution: {integrity: sha512-GnxPqmfpKlhsqkfIbSeVbQEHWMHAQdK04XAhPx+xIC8ysjS60n2TCfHl3ZV0McoeoMFEtxV0QSjFK/3GKWat4Q==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
   util-deprecate@1.0.2:
@@ -4178,12 +4169,6 @@ snapshots:
 
   '@colors/colors@1.5.0':
     optional: true
-
-  '@containerbase/base@15.1.53(zod@4.6.7)':
-    dependencies:
-      semver: 7.8.6
-    optionalDependencies:
-      zod: 4.6.7
 
   '@containerbase/base@15.1.54(zod@4.6.7)':
     dependencies:
@@ -4722,7 +4707,7 @@ snapshots:
 
   '@renovatebot/osv-offline-db@4.5.13(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.53(zod@4.6.7)
+      '@containerbase/base': 15.1.54(zod@4.6.7)
       debug: 4.4.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
@@ -7093,7 +7078,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.49.0(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.49.1(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -7211,7 +7196,7 @@ snapshots:
       tar: 8.1.8
       toml-eslint-parser: 1.0.3
       upath: 3.0.8
-      url-join: 6.0.0
+      url-join: 6.0.1
       validate-npm-package-name: 7.0.2
       xmldoc: 3.0.0
       yaml: 2.9.1
@@ -7672,7 +7657,7 @@ snapshots:
 
   url-join@5.2.0: {}
 
-  url-join@6.0.0: {}
+  url-join@6.0.1: {}
 
   util-deprecate@1.0.2: {}
 
