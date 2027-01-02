@@ -204,8 +204,8 @@ importers:
         specifier: 3.26.0
         version: 3.26.0(@opentelemetry/api@1.10.0)
       renovate:
-        specifier: 45.60.6
-        version: 45.60.6(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.60.7
+        version: 45.60.7(supports-color@7.2.0)(typanion@3.14.0)
       semantic-release:
         specifier: 26.0.3
         version: 26.0.3(supports-color@7.2.0)
@@ -1702,8 +1702,8 @@ packages:
     resolution: {integrity: sha512-/zvGoYn0y27QTBmK+0B+oPdEPC4fKGUmJsMTQbDjqph00TrkqfVFW/M+C6ya54sYCgHC6QCwK/mI6djt8cEGHQ==}
     engines: {node: ^22.18 || >= 24}
 
-  croner@11.2.0:
-    resolution: {integrity: sha512-+Aq6/3KuXdJLKVS7sjykUMyqgfIOogCJwcaqhB/6QU/toTrOnEWNhr5EPblhms5Wx+rlOr63N9m7al6lQR0NrQ==}
+  croner@11.2.1:
+    resolution: {integrity: sha512-hjI6YpuuHXKEuNp6JvNqqtz0KUxgTFGBoqQQ9A77kN5kF+INZdQoqFI9J7nQF8H9LXK/vKMVBt27X2qSljrd5A==}
     engines: {node: '>=18.0'}
 
   cronstrue@3.71.0:
@@ -3200,8 +3200,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.60.6:
-    resolution: {integrity: sha512-+V9hDQF/pCbQLyMPpT5311lVZFFj2gwwVx5nJc5lbMkfVryraBYXtF8O+HafbSf4bLklZHN6txQQkJ6RBlrtvQ==}
+  renovate@45.60.7:
+    resolution: {integrity: sha512-ayIncIAnoa8UYXzMqgwL710uKMtuFM2R9/SST0zuoiNHpin+5yOSofmLv6FSoydAkwuiZ6r0HH34qm/SEjjjuQ==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -5319,7 +5319,7 @@ snapshots:
       env-paths: 2.2.1
       js-yaml: 5.5.0
 
-  croner@11.2.0: {}
+  croner@11.2.1: {}
 
   cronstrue@3.71.0: {}
 
@@ -6940,7 +6940,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.60.6(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.60.7(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -6995,7 +6995,7 @@ snapshots:
       clean-git-ref: 2.0.1
       commander: 15.1.0
       common-tags: 1.8.2
-      croner: 11.2.0
+      croner: 11.2.1
       cronstrue: 3.71.0
       deepmerge: 4.3.1
       dequal: 2.0.3
